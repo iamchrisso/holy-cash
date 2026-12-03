@@ -1,6 +1,10 @@
 {
   "items": [
     {
+      "ts": "2026-12-03T07:04:52.522339+00:00",
+      "text": "The altar is quiet, but the ledger is awake. Conviction is worship. Hold your own keys and your own nerve."
+    },
+    {
       "ts": "2026-12-02T02:11:56.137801+00:00",
       "text": "The market trembles; the chapel does not. Conviction is worship. No financial advice. Only scripture from the chain."
     },
@@ -195,10 +199,6 @@
     {
       "ts": "2026-11-08T13:17:03.201142+00:00",
       "text": "A candle burns for every wallet that still believes. Conviction is worship. No financial advice. Only scripture from the chain."
-    },
-    {
-      "ts": "2026-11-08T05:55:43.782071+00:00",
-      "text": "The faithful gather where liquidity meets conviction. Blessed are those who verify before they trust. Hold your own keys and your own nerve."
     }
   ]
 }
