@@ -1,6 +1,10 @@
 {
   "items": [
     {
+      "ts": "2026-12-15T10:00:46.744235+00:00",
+      "text": "The altar is quiet, but the ledger is awake. The chain remembers every offering. The sermon continues."
+    },
+    {
       "ts": "2026-12-14T07:47:38.521144+00:00",
       "text": "The market trembles; the chapel does not. The chain remembers every offering. Hold your own keys and your own nerve."
     },
@@ -195,10 +199,6 @@
     {
       "ts": "2026-11-16T06:20:16.447940+00:00",
       "text": "The altar is quiet, but the ledger is awake. Paper hands may confess; diamond hands may testify. No financial advice. Only scripture from the chain."
-    },
-    {
-      "ts": "2026-11-15T18:47:26.775264+00:00",
-      "text": "The altar is quiet, but the ledger is awake. Faith is liquidity. Hold your own keys and your own nerve."
     }
   ]
 }
