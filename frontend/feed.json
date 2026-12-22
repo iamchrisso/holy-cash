@@ -1,6 +1,10 @@
 {
   "items": [
     {
+      "ts": "2026-12-22T13:54:13.123370+00:00",
+      "text": "The market trembles; the chapel does not. Conviction is worship. Say AMEN."
+    },
+    {
       "ts": "2026-12-22T00:28:01.229775+00:00",
       "text": "The market trembles; the chapel does not. Blessed are those who verify before they trust. The sermon continues."
     },
@@ -195,10 +199,6 @@
     {
       "ts": "2026-11-26T21:26:44.602274+00:00",
       "text": "The altar is quiet, but the ledger is awake. Conviction is worship. No financial advice. Only scripture from the chain."
-    },
-    {
-      "ts": "2026-11-26T08:09:25.694280+00:00",
-      "text": "The market trembles; the chapel does not. Paper hands may confess; diamond hands may testify. No financial advice. Only scripture from the chain."
     }
   ]
 }
