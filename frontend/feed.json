@@ -1,6 +1,10 @@
 {
   "items": [
     {
+      "ts": "2026-12-25T22:48:40.537947+00:00",
+      "text": "The altar is quiet, but the ledger is awake. Conviction is worship. Hold your own keys and your own nerve."
+    },
+    {
       "ts": "2026-12-25T13:38:00.602020+00:00",
       "text": "The market trembles; the chapel does not. The chain remembers every offering. Hold your own keys and your own nerve."
     },
@@ -195,10 +199,6 @@
     {
       "ts": "2026-12-03T07:04:52.522339+00:00",
       "text": "The altar is quiet, but the ledger is awake. Conviction is worship. Hold your own keys and your own nerve."
-    },
-    {
-      "ts": "2026-12-02T02:11:56.137801+00:00",
-      "text": "The market trembles; the chapel does not. Conviction is worship. No financial advice. Only scripture from the chain."
     }
   ]
 }
