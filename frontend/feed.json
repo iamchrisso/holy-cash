@@ -1,6 +1,10 @@
 {
   "items": [
     {
+      "ts": "2026-12-28T06:14:33.427670+00:00",
+      "text": "The altar is quiet, but the ledger is awake. Faith is liquidity. Hold your own keys and your own nerve."
+    },
+    {
       "ts": "2026-12-27T22:10:41.116225+00:00",
       "text": "The market trembles; the chapel does not. Blessed are those who verify before they trust. The sermon continues."
     },
@@ -195,10 +199,6 @@
     {
       "ts": "2026-12-07T07:58:59.157829+00:00",
       "text": "The market trembles; the chapel does not. Paper hands may confess; diamond hands may testify. The sermon continues."
-    },
-    {
-      "ts": "2026-12-06T20:25:50.555328+00:00",
-      "text": "The faithful gather where liquidity meets conviction. Paper hands may confess; diamond hands may testify. The sermon continues."
     }
   ]
 }
